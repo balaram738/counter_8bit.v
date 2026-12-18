@@ -1,0 +1,8 @@
+{ "DESIGN_NAME": "counter_8bit",
+  "VERILOG_FILES": "dir::src/counter_8bit.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10.0,
+  "FP_SIZING": "relative",
+  "PL_TARGET_DENSITY_PCT": 55,
+  "SYNTH_STRATEGY": "DELAY 0",
+  "DESIGN_IS_CORE": 0}

@@ -1,0 +1,5 @@
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+reports/
+__pycache__/
